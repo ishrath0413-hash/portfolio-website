@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#333;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    width:80%;
+    margin:auto;
+    padding:40px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#0d6efd;
+}
+
+#about img{
+    width:180px;
+    border-radius:50%;
+    display:block;
+    margin:20px auto;
+}
+
+#about p{
+    text-align:center;
+    line-height:30px;
+}
+
+ul{
+    text-align:center;
+    list-style:none;
+}
+
+ul li{
+    display:inline-block;
+    background:#0d6efd;
+    color:white;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:20px;
+}
+
+.project{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 8px gray;
+}
+
+.btn{
+    display:block;
+    width:200px;
+    margin:20px auto;
+    text-align:center;
+    text-decoration:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#084298;
+}
+
+#contact{
+    text-align:center;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
